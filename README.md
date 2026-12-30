@@ -1,17 +1,21 @@
-# Hi, I am Jui Acharjee Pinky
+## Hi 👋, I'm Jui Acharjee Pinky
 
-Data & AI | MSc Mathematics (degree recognised in Finland) | BEng IT, Smart IoT Systems, Metropolia UAS — 229 credits, thesis remaining
+Data & AI in Helsinki, Finland · BEng IT Smart IoT Systems student at Metropolia · MSc Mathematics
 
-Based in Helsinki, Finland. English C1, Finnish B1 improving.
+I work with data cleaning, validation, predictive modelling and dashboards. I am interested in data, AI and data centre IT roles where I can learn and grow with a team.
 
-Skills: Python, SQL, Power BI, Pandas/NumPy, Scikit-learn, Streamlit, Excel, data cleaning/validation, predictive modelling, dashboards.
+## 🛠️ Tech stack
 
-Projects:
-- Customer Sales & Churn Dashboard — Power BI, SQL, 2,000 customers
-- AI Server Failure Prediction — Python, early warning risk %
-- Data Centre Monitoring Dashboard — 120 servers, alerts
-- Data Centre Incident Tracker — tickets, priority, SLA
-- Linux Server Health Check — Bash
+**Data & AI**
 
-All portfolio data synthetic and labelled. No real customer or patient data.
-Email juipinkijui@gmail.com, LinkedIn linkedin.com/in/jui-acharjee-metropolia
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-365B75) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black) ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+
+**Tools**
+
+![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+
+## 🤖 How I work with AI
+
+I use AI tools to plan, check and improve my work. I check results carefully and keep data honest and clearly labelled.
+
+📧 juipinkijui@gmail.com · LinkedIn: linkedin.com/in/jui-acharjee-metropolia
