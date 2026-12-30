@@ -2,7 +2,7 @@
 
 Data & AI | MSc Mathematics (degree recognised in Finland) | BEng IT, Smart IoT Systems, Metropolia UAS — 229 credits, thesis remaining
 
-Based in Masala, Kirkkonummi, Finland since 2016. English C1, Finnish B1 improving.
+Based in Helsinki, Finland. English C1, Finnish B1 improving.
 
 Skills: Python, SQL, Power BI, Pandas/NumPy, Scikit-learn, Streamlit, Excel, data cleaning/validation, predictive modelling, dashboards.
 
