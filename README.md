@@ -1,17 +1,17 @@
-### Hi there 👋, Hello, Welcome to My GitHub Profile! 👋
-####  I'm Jui Acharjee, a passionate IT student .Currently pursuing my Bachelor's in Information Technology at Metropolia UAS, I have a keen interest in various facets of IT, including networking, IT security,  IoT, data science  and ML
-![ I'm Jui Acharjee, a passionate IT student .Currently pursuing my Bachelor's in Information Technology at Metropolia UAS, I have a keen interest in various facets of IT, including networking, IT security,  IoT, data science  and ML](https://i.imgur.com/DSz2wbg.gif?1)
+# Hi, I am Jui Acharjee Pinky
 
+Data & AI | MSc Mathematics (degree recognised in Finland) | BEng IT, Smart IoT Systems, Metropolia UAS — 229 credits, thesis remaining
 
-Skills:  **Python**, **SQL**, **C++**, **NumPy**, **Pandas**, **Matplotlib**, **Seaborn**,**scikit-learn**, **Tensor**,**Keras**, **Flask**, **JavaScript**, **HTML** and **CSS**
+Based in Masala, Kirkkonummi, Finland since 2016. English C1, Finnish B1 improving.
 
-- 🌱 I’m currently learning Machine learning 
-- 📫 How to reach me: juipinkijui@gmail.com 
+Skills: Python, SQL, Power BI, Pandas/NumPy, Scikit-learn, Streamlit, Excel, data cleaning/validation, predictive modelling, dashboards.
 
+Projects:
+- Customer Sales & Churn Dashboard — Power BI, SQL, 2,000 customers
+- AI Server Failure Prediction — Python, early warning risk %
+- Data Centre Monitoring Dashboard — 120 servers, alerts
+- Data Centre Incident Tracker — tickets, priority, SLA
+- Linux Server Health Check — Bash
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/acharjee19)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/jui-acharjee-metropolia/)  
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=acharjee19)](https://github.com/anuraghazra/github-readme-stats)
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=acharjee19&show_icons=true)  
-
+All portfolio data synthetic and labelled. No real customer or patient data.
+Email juipinkijui@gmail.com, LinkedIn linkedin.com/in/jui-acharjee-metropolia
